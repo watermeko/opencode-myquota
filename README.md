@@ -1,6 +1,6 @@
 # opencode-myquota
 
-OpenCode 插件 —— 在会话空闲时自动查询 API 配额并以 Toast 通知显示。
+OpenCode 插件 —— 在会话空闲时自动查询中转站API 配额并以 Toast 通知显示。
 
 ## 效果展示
 
@@ -16,6 +16,8 @@ curl -fsSL https://raw.githubusercontent.com/watermeko/opencode-myquota/main/plu
 ```
 
 ## 示例配置
+
+在`~/.config/opencode/`下创建`myquota.json`。
 
 以下是适用于Foxcode中转站的示例配置。`Bearer xxxx`可通过开发者控制台查看。
 
@@ -41,8 +43,8 @@ curl -fsSL https://raw.githubusercontent.com/watermeko/opencode-myquota/main/plu
 {
   "url": "https://privnode.com/api/user/self",
   "headers": {
-    "authorization": "G8fh7Fd9X4p6KoGn/NoD8yzc3AXBLg==",
-    "New-Api-User": 2112
+    "authorization": "xxxx",
+    "New-Api-User": 1234
   },
   "fields": {
     "quotaRemaining": "data.quota",
@@ -54,3 +56,6 @@ curl -fsSL https://raw.githubusercontent.com/watermeko/opencode-myquota/main/plu
 }
 ```
 
+## 关于
+
+本插件不是Opencode团队开发，与Opencode无隶属关系。
