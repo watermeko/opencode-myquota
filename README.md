@@ -10,10 +10,19 @@ OpenCode 插件 —— 在会话空闲时自动查询中转站API 配额并以 T
 
 将插件文件下载到你的 OpenCode 插件目录：
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/watermeko/opencode-myquota/main/plugins/myquota.ts \
-  -o ~/.config/opencode/plugins/myquota.ts
+### Windows
+
+```powershell
+curl -fsSL https://raw.githubusercontent.com/watermeko/opencode-myquota/main/plugins/myquota.ts -o $env:USERPROFILE/.config/opencode/plugins/myquota.ts
 ```
+
+### Linux
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/watermeko/opencode-myquota/main/plugins/myquota.ts -o ~/.config/opencode/plugins/myquota.ts
+```
+
+
 
 ## 示例配置
 

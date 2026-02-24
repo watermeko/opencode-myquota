@@ -50,7 +50,6 @@ export default async ({ client }: any) => ({
       const used = getValidNumber(data, cfg.fields.quotaUsed);
       let usage = getValidNumber(data, cfg.fields.usagePercentage);
 
-      // 2. 核心逻辑：如果 usage 为空，尝试通过 remaining 和 used 计算
       if (
         usage === undefined &&
         remaining !== undefined &&
